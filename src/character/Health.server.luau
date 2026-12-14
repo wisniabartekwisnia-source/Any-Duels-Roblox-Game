@@ -1,0 +1,1 @@
+-- Pusty skrypt o nazwie "Health" wyłącza domyślną regenerację życia Roblox.

@@ -1,0 +1,16 @@
+# Pliki miejsca (place) Roblox - nie trzymamy ich w Git
+*.rbxl
+*.rbxlx
+
+# Pliki blokady Roblox Studio
+*.rbxl.lock
+*.rbxlx.lock
+
+# Paczki (Wally) i pliki generowane
+Packages/
+sourcemap.json
+
+# Obsidian: układ okien zmienia się przy każdym otwarciu
+obsydian/**/.obsidian/workspace*.json
+
+docs/.obsidian/workspace*.json
